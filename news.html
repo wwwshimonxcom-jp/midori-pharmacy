@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お知らせ一覧｜みどり薬局</title>
+  <meta name="description" content="みどり薬局からのお知らせ、健康に役立つ情報、営業時間変更などをご案内します。">
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html"><img src="assets/logo-midori.png" alt="みどり薬局"></a>
+        <nav class="global-nav" aria-label="グローバルナビゲーション"><a href="index.html">ホーム</a><a href="about.html">薬局案内</a><a href="service.html">サービス</a><a class="is-active" href="news.html">お知らせ</a><a href="access.html">アクセス</a><a href="recruit.html">採用情報</a><a href="contact.html">お問い合わせ</a></nav>
+        <a class="line-header" href="#" data-toast="LINE連携は公開時に公式アカウントへ接続します。"><img src="assets/icon-chat.png" alt="">LINEで<br>処方せん送信</a>
+        <button class="menu-toggle" type="button" aria-label="メニューを開閉" aria-expanded="false"><img src="assets/menu-icon.png" alt=""></button>
+      </div>
+      <nav class="mobile-drawer" aria-label="モバイルナビゲーション"><a href="index.html">ホーム</a><a href="about.html">薬局案内</a><a href="service.html">サービス</a><a href="news.html">お知らせ</a><a href="access.html">アクセス</a><a href="recruit.html">採用情報</a><a href="contact.html">お問い合わせ</a></nav>
+    </header>
+    <main>
+      <section class="page-title">
+        <div class="container">
+          <div class="breadcrumb">ホーム ＞ <span>お知らせ一覧</span></div>
+          <h1>お知らせ一覧</h1>
+          <p>みどり薬局からのお知らせや、健康に役立つ情報をお届けします。</p>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="container">
+          <div class="card news-board">
+            <div class="category-tabs" aria-label="カテゴリで絞り込み">
+              <button class="is-active" type="button" data-filter="all">すべて</button>
+              <button type="button" data-filter="notice">お知らせ</button>
+              <button type="button" data-filter="service">サービス・取り組み</button>
+              <button type="button" data-filter="health">健康情報</button>
+              <button type="button" data-filter="hours">休業・営業時間</button>
+              <button type="button" data-filter="recruit">採用情報</button>
+            </div>
+            <a class="news-row" href="news-detail.html" data-category="notice"><time>2024.05.20</time><span class="tag">お知らせ</span><h2>ゴールデンウィークの営業について</h2><img src="assets/news-calendar.jpg" alt=""><span>›</span></a>
+            <a class="news-row" href="news-detail.html" data-category="service"><time>2024.04.15</time><span class="tag">サービス・取り組み</span><h2>オンライン服薬指導をはじめました</h2><img src="assets/news-online.jpg" alt=""><span>›</span></a>
+            <a class="news-row" href="news-detail.html" data-category="health"><time>2024.03.01</time><span class="tag blue">健康情報</span><h2>健康相談会を開催しました</h2><img src="assets/news-consult.jpg" alt=""><span>›</span></a>
+            <a class="news-row" href="news-detail.html" data-category="notice"><time>2024.02.10</time><span class="tag">お知らせ</span><h2>お薬手帳アプリ連携サービスのご案内</h2><img src="assets/news-notebook.jpg" alt=""><span>›</span></a>
+            <a class="news-row" href="news-detail.html" data-category="hours"><time>2024.01.05</time><span class="tag gray">休業・営業時間</span><h2>1月の営業時間変更のお知らせ</h2><img src="assets/news-clock.jpg" alt=""><span>›</span></a>
+            <div class="pager"><span>‹ 前へ</span><span class="current">1</span><a href="#">2</a><a href="#">3</a><span>…</span><a href="#">10</a><a href="#">次へ ›</a></div>
+          </div>
+          <div class="two-col mt-22">
+            <section class="line-banner">
+              <div><h3>LINEで処方せんを送信できます</h3><p>事前に処方せんを送ると、待ち時間を短縮できます。</p></div>
+              <div class="line-actions"><a class="yellow-btn" href="#" data-toast="LINE連携は公開時に公式アカウントへ接続します。">LINEで送信する　›</a></div>
+              <img class="line-illust" src="assets/illust-line-phone.png" alt="">
+            </section>
+            <section class="contact-card card">
+              <img src="assets/icon-phone.png" alt="">
+              <div><h3>お電話でのお問い合わせ</h3><p>ご不明な点がございましたら、お気軽にお問い合わせください。</p><div class="tel-number">03-1234-5678</div></div>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><div class="container footer-main"><div class="footer-logo"><img src="assets/logo-midori.png" alt="みどり薬局"><p>〒123-4567 東京都練馬区練町1-2-3 みどりビル1F<br>TEL 03-1234-5678</p></div><nav class="footer-links"><a href="index.html">ホーム</a><a href="news.html">お知らせ</a><a href="contact.html">お問い合わせ</a><a href="about.html">薬局案内</a><a href="access.html">アクセス</a><a href="privacy.html">プライバシーポリシー</a><a href="service.html">サービス</a><a href="recruit.html">採用情報</a><a href="sitemap.html">サイトマップ</a></nav><div class="footer-hours">営業時間　月〜金 9:00〜18:30<br>土 9:00〜13:00<br><b>定休日　日曜・祝日</b></div></div><div class="copyright">© 2024 みどり薬局 All Rights Reserved.</div></footer>
+  </div>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
